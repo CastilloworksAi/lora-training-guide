@@ -1,0 +1,9 @@
+.DS_Store
+*.png
+*.jpg
+*.jpeg
+*.safetensors
+*.gguf
+*.txt
+!datasets/my_subject/.gitkeep
+!output/.gitkeep
