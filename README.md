@@ -8,9 +8,9 @@ Pair this with the [comfyui-workflows](https://github.com/CastilloworksAi/comfyu
 
 ## What's in here
 
-- [`GUIDE.md`](GUIDE.md) — full beginner walkthrough: image generation basics, every workflow explained, and the complete 0-to-trained-LoRA pipeline
-- `datasets/my_subject/` — put your training images and caption `.txt` files here
-- `output/` — trained LoRA files land here after training completes
+- [`GUIDE.md`](GUIDE.md): full beginner walkthrough: image generation basics, every workflow explained, and the complete 0-to-trained-LoRA pipeline
+- `datasets/my_subject/`: put your training images and caption `.txt` files here
+- `output/`: trained LoRA files land here after training completes
 
 ---
 
@@ -27,7 +27,7 @@ git clone https://github.com/CastilloworksAi/lora-training-guide
 
 4. Open `flux_lora_train.json` in ComfyUI and point the dataset path to `./datasets/my_subject`
 
-5. Run training — your LoRA saves to `./output/`
+5. Run training. Your LoRA saves to `./output/`
 
 6. Move the `.safetensors` to `~/ComfyUI/models/loras/flux/` and use it in generation workflows
 
@@ -54,7 +54,7 @@ These are the defaults in `flux_lora_train.json` and work well as a starting poi
 |---|---|---|
 | Steps | 3000 (4 loops × 750) | Good for 20–50 images |
 | Rank | 16 | Balanced quality vs file size |
-| Optimizer | CAME | Adaptive — no manual LR tuning needed |
+| Optimizer | CAME | Adaptive, no manual LR tuning needed |
 | Resolution | 512 / 768 / 1024 multi-res | Flux performs well with multi-resolution |
 | Gradient checkpointing | On | Reduces VRAM usage |
 | Cache latents | Disk | Reduces VRAM usage |
@@ -63,4 +63,4 @@ If you get out-of-memory errors: reduce batch size to 1, or remove the 1024 reso
 
 ---
 
-MIT License — castilloworks.ai
+MIT License. castilloworks.ai
